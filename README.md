@@ -1,0 +1,1 @@
+# DOCKER-friendly-fishstick
